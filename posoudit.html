@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+<div class="container">
+
+<a class="navbar-brand" href="index.html">Vonný bar</a>
+
+<div class="navbar-nav ms-auto">
+<a class="nav-link" href="index.html">Náš bar</a>
+<a class="nav-link" href="posoudit.html">Posoudit vůni</a>
+<a class="nav-link" href="#">Můj GitHub</a>
+</div>
+
+</div>
+</nav>
+
+
+<div class="formular">
+
+<h2>Posoudit vůni</h2>
+
+<form>
+
+<div class="mb-3">
+<label class="form-label">Název vůně</label>
+<input type="text" class="form-control" required placeholder="Název vůně">
+</div>
+
+
+<div class="mb-3">
+<label class="form-label">Typ vůně</label><br>
+
+<input type="radio" name="typ"> Květinová<br>
+<input type="radio" name="typ"> Ovocná<br>
+<input type="radio" name="typ"> Kořeněná<br>
+<input type="radio" name="typ"> Experimentální
+
+</div>
+
+
+<div class="mb-3">
+<label class="form-label">Datum vytvoření</label>
+<input type="date" class="form-control">
+</div>
+
+
+<div class="mb-3">
+<label class="form-label">Intenzita vůně</label>
+<input type="range" class="form-range" min="0" max="100">
+</div>
+
+
+<div class="mb-3">
+<label class="form-label">Barva vůně</label>
+<input type="color" class="form-control form-control-color">
+</div>
+
+
+<div class="mb-3">
+<label class="form-label">Kód vzorku</label>
+<input type="text" class="form-control" placeholder="VB-123A">
+</div>
+
+
+<div class="mb-3">
+<label class="form-label">Email</label>
+<input type="email" class="form-control">
+</div>
+
+
+<div class="mb-3">
+<label class="form-label">Obrázek vzorku</label>
+<input type="file" class="form-control">
+</div>
+
+
+<button class="btn btn-primary">Odeslat</button>
+
+</form>
+
+</div>
+
+
+    
+</body>
+</html>

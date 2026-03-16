@@ -1,0 +1,171 @@
+body{
+    background: linear-gradient(135deg,#eeeff1,#e4ecf7);
+    font-family: Arial, Helvetica, sans-serif;
+    min-height:100vh;
+}
+
+h2,h3{
+    font-weight:600;
+}
+
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+
+.navbar-brand{
+    font-weight:bold;
+    font-size:1.4rem;
+}
+
+.nav-link{
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#fd510d;
+    transform:scale(1.05);
+}
+
+
+/* ===== KARTY VŮNÍ ===== */
+
+.card{
+    border:none;
+    border-radius:12px;
+    overflow:hidden;
+    transition:0.3s;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card img{
+    height:200px;
+    object-fit:cover;
+}
+
+.card-title{
+    font-weight:600;
+}
+
+.card-text{
+    color:#555;
+}
+
+
+/* ===== TLAČÍTKA ===== */
+
+.btn{
+    border-radius:8px;
+    padding:8px 16px;
+    transition:0.25s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+
+/* ===== MAPA ===== */
+
+iframe{
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+/* ===== FORMULÁŘ ===== */
+
+.form-box{
+    max-width:600px;
+    margin:auto;
+    background:#e21010;
+    padding:25px;
+    border-radius:12px;
+    border:2px solid #000;
+    box-shadow:0 6px 18px rgba(0,0,0,0.1);
+}
+
+.form-box h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.form-control{
+    border-radius:8px;
+}
+
+.form-control:focus{
+    box-shadow:0 0 5px rgba(13,110,253,0.5);
+    border-color:#0d6efd;
+}
+
+
+/* ===== RANGE SLIDER ===== */
+
+.form-range{
+    cursor:pointer;
+}
+
+
+/* ===== RESPONSIVE DROBNOSTI ===== */
+
+@media (max-width:768px){
+
+    h2{
+        text-align:center;
+    }
+
+    iframe{
+        margin-top:15px;
+    }
+
+}
+
+.formular{
+    max-width: 600px;
+    width: 90%;
+    margin: 40px auto;
+    padding: 40px;
+    display: block;
+    background-color: #a6c8ff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.formular form {
+    display: block;
+    gap: 12px;
+}
+
+.formular form {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formular .form-control,
+.formular .form-range,
+.formular .form-control-color,
+.formular input[type="file"] {
+    width: 100%;
+}
+
+.formular h2 {
+    color: #fff;
+    text-align: center;
+}
+
+.formular .form-control,
+.formular .form-range,
+.formular .form-control-color,
+.formular input[type="file"] {
+    border-radius: 8px;
+}
